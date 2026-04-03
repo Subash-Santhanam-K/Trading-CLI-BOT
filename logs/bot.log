@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-04-04 01:25:21",
+  "level": "INFO",
+  "event": "order_start",
+  "order_group_id": "ORDER_001",
+  "order_phase": "START",
+  "order_type_label": "MARKET",
+  "symbol": "BTCUSDT",
+  "side": "BUY"
+}
+{
+  "timestamp": "2026-04-04 01:25:21",
+  "level": "INFO",
+  "event": "order_request",
+  "order_group_id": "ORDER_001",
+  "order_phase": "REQUEST",
+  "order_type_label": "MARKET",
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.01,
+  "price": null
+}
+{
+  "timestamp": "2026-04-04 01:25:21",
+  "level": "INFO",
+  "event": "order_response",
+  "order_group_id": "ORDER_001",
+  "order_phase": "RESPONSE",
+  "order_type_label": "MARKET",
+  "orderId": "684794",
+  "status": "FILLED",
+  "executedQty": 0.01,
+  "avgPrice": "market_price"
+}
+{
+  "timestamp": "2026-04-04 01:25:21",
+  "level": "INFO",
+  "event": "order_complete",
+  "order_group_id": "ORDER_001",
+  "order_phase": "END",
+  "order_type_label": "MARKET",
+  "summary": {
+    "symbol": "BTCUSDT",
+    "side": "BUY",
+    "type": "MARKET",
+    "status": "FILLED",
+    "executedQty": 0.01,
+    "avgPrice": "market_price"
+  }
+}
+
+{
+  "timestamp": "2026-04-04 01:25:48",
+  "level": "INFO",
+  "event": "order_start",
+  "order_group_id": "ORDER_001",
+  "order_phase": "START",
+  "order_type_label": "LIMIT",
+  "symbol": "ETHUSDT",
+  "side": "SELL"
+}
+{
+  "timestamp": "2026-04-04 01:25:48",
+  "level": "INFO",
+  "event": "order_request",
+  "order_group_id": "ORDER_001",
+  "order_phase": "REQUEST",
+  "order_type_label": "LIMIT",
+  "symbol": "ETHUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": 0.02,
+  "price": 60000.0
+}
+{
+  "timestamp": "2026-04-04 01:25:48",
+  "level": "INFO",
+  "event": "order_response",
+  "order_group_id": "ORDER_001",
+  "order_phase": "RESPONSE",
+  "order_type_label": "LIMIT",
+  "orderId": "323416",
+  "status": "FILLED",
+  "executedQty": 0.02,
+  "avgPrice": "60000.00"
+}
+{
+  "timestamp": "2026-04-04 01:25:48",
+  "level": "INFO",
+  "event": "order_complete",
+  "order_group_id": "ORDER_001",
+  "order_phase": "END",
+  "order_type_label": "LIMIT",
+  "summary": {
+    "symbol": "ETHUSDT",
+    "side": "SELL",
+    "type": "LIMIT",
+    "status": "FILLED",
+    "executedQty": 0.02,
+    "avgPrice": "60000.00"
+  }
+}
+
